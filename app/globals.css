@@ -1,26 +1,310 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --ink: #101113;
+  --graphite: #191b1f;
+  --paper: #f2f0e9;
+  --silver: #a8abb1;
+  --acid: #d9fa56;
+  --cobalt: #7296ff;
+  --amber: #f4b76a;
+  --line: #30343a;
+  --danger: #ff8b7a;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-ink: var(--ink);
+  --color-graphite: var(--graphite);
+  --color-paper: var(--paper);
+  --color-silver: var(--silver);
+  --color-acid: var(--acid);
+  --color-cobalt: var(--cobalt);
+  --color-amber: var(--amber);
+  --color-line: var(--line);
+  --color-danger: var(--danger);
+  --font-display: var(--font-space-grotesk);
+  --font-sans: var(--font-manrope);
+  --font-mono: var(--font-ibm-plex-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--ink);
+  color: var(--paper);
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100%;
+  margin: 0;
+  background:
+    radial-gradient(1200px 600px at 80% -10%, rgba(114, 150, 255, 0.08), transparent 55%),
+    radial-gradient(900px 500px at 0% 20%, rgba(217, 250, 86, 0.04), transparent 50%),
+    var(--ink);
+  color: var(--paper);
+  font-family: var(--font-manrope), sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+::selection {
+  background: rgba(217, 250, 86, 0.28);
+  color: var(--paper);
+}
+
+:focus-visible {
+  outline: 2px solid var(--acid);
+  outline-offset: 3px;
+}
+
+@layer base {
+  a {
+    color: inherit;
+  }
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.grain {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  opacity: 0.09;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");
+}
+
+.container-page {
+  width: min(1280px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.section {
+  padding-block: 72px;
+}
+
+.kicker {
+  font-family: var(--font-ibm-plex-mono), monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--silver);
+}
+
+.display {
+  font-family: var(--font-space-grotesk), sans-serif;
+  font-weight: 560;
+  letter-spacing: -0.035em;
+  line-height: 1.05;
+}
+
+.hero-title {
+  font-size: clamp(2.375rem, 6vw, 4.75rem);
+}
+
+.section-title {
+  font-size: clamp(1.85rem, 3.4vw, 3rem);
+}
+
+.measure {
+  max-width: 42rem;
+}
+
+.rule {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--line), transparent);
+}
+
+.panel {
+  background: var(--graphite);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.tech-label {
+  font-family: var(--font-ibm-plex-mono), monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cobalt);
+}
+
+@layer components {
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 48px;
+  padding: 0.7rem 1.15rem;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: 0.95rem;
+  font-weight: 650;
+  text-decoration: none;
+  transition:
+    transform 160ms ease,
+    background-color 160ms ease,
+    border-color 160ms ease,
+    color 160ms ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn-primary {
+  background: var(--acid);
+  color: #000;
+}
+
+.btn-primary:hover {
+  background: #e6ff7a;
+  color: #000;
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--paper);
+  border-color: var(--line);
+}
+
+.btn-secondary:hover {
+  border-color: #4a5058;
+  background: rgba(242, 240, 233, 0.04);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--paper);
+  padding-inline: 0.4rem;
+}
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.field label,
+.field legend {
+  font-size: 0.92rem;
+  font-weight: 650;
+}
+
+.hint {
+  color: var(--silver);
+  font-size: 0.88rem;
+}
+
+.input,
+.select,
+.textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #14161a;
+  color: var(--paper);
+  font: inherit;
+}
+
+.textarea {
+  min-height: 132px;
+  resize: vertical;
+}
+
+.input[aria-invalid="true"],
+.select[aria-invalid="true"],
+.textarea[aria-invalid="true"] {
+  border-color: var(--danger);
+}
+
+.error-text {
+  color: var(--danger);
+  font-size: 0.86rem;
+}
+
+.notice {
+  display: flex;
+  gap: 0.75rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid rgba(244, 183, 106, 0.35);
+  border-radius: 10px;
+  background: rgba(244, 183, 106, 0.08);
+  color: var(--paper);
+}
+
+.grid-fade {
+  background-image:
+    linear-gradient(rgba(48, 52, 58, 0.45) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(48, 52, 58, 0.45) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.reveal {
+  animation: rise 700ms ease both;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes trace {
+  from {
+    stroke-dashoffset: 240;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.trace-line {
+  stroke-dasharray: 8 10;
+  animation: trace 8s linear infinite;
+}
+
+@media (max-width: 767px) {
+  .container-page {
+    width: min(1280px, calc(100% - 32px));
+  }
+
+  .section {
+    padding-block: 48px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .btn,
+  .reveal,
+  .trace-line {
+    animation: none;
+    transition: none;
+  }
+
+  .btn:hover {
+    transform: none;
+  }
 }
