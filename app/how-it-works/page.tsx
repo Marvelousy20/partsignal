@@ -7,7 +7,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata = pageMetadata({
   title: "How it works",
   description:
-    "See the intended PartSignal workflow: show the equipment, research the component, compare supplier offers, then purchase and arrange installation.",
+    "See the intended PartSignals workflow: show the equipment, research the component, compare supplier offers, then purchase and arrange installation.",
   path: "/how-it-works",
 });
 
@@ -17,7 +17,7 @@ export default function HowItWorksPage() {
       <PageIntro
         kicker="How it works"
         title="A sourcing path that starts with the machine, not the catalogue."
-        description="PartSignal is designed for the moment a part fails and the name is unknown. The workflow below is the product vision."
+        description="PartSignals is designed for the moment a part fails and the name is unknown. The workflow below is the product vision."
       />
       <section className="container-page pb-8">
         <div className="grid gap-4">

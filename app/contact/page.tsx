@@ -1,11 +1,12 @@
 import { EnquiryForm } from "@/components/forms/enquiry-form";
 import { PageIntro } from "@/components/ui/page-intro";
+import { site } from "@/lib/config/site";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
   title: "Contact Us",
   description:
-    "Tell PartSignal what you need: help finding a part, supplying components or arranging business sourcing.",
+    "Tell PartSignals what you need: help finding a part, supplying components or arranging business sourcing.",
   path: "/contact",
 });
 
@@ -21,7 +22,11 @@ export default function ContactPage() {
         <div>
           <h2 className="display text-3xl">Enquiries</h2>
           <p className="mt-4 text-silver">
-            Use the form for part requests, supplier interest, technician interest,
+            Email{" "}
+            <a href={`mailto:${site.email}`} className="text-acid no-underline hover:text-paper">
+              {site.email}
+            </a>{" "}
+            or use the form for part requests, supplier interest, technician interest,
             business sourcing or privacy questions. Include the equipment type and
             destination when the question is about a specific part.
           </p>

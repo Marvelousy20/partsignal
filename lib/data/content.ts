@@ -62,7 +62,7 @@ export const faqs = [
   {
     question: "What if I do not know the part name?",
     answer:
-      "That is the point of PartSignal. You can start with a photograph, a description of the equipment, a model or serial number, or a technical manual. The intended identification process uses those clues to research candidate components.",
+      "That is the point of PartSignals. You can start with a photograph, a description of the equipment, a model or serial number, or a technical manual. The intended identification process uses those clues to research candidate components.",
   },
   {
     question: "What information helps most?",

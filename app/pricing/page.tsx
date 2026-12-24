@@ -6,7 +6,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata = pageMetadata({
   title: "Pricing",
   description:
-    "PartSignal pricing in USD: standard requests, emergency sourcing, supplier membership and business equipment management.",
+    "PartSignals pricing in USD: standard requests, emergency sourcing, supplier membership and business equipment management.",
   path: "/pricing",
 });
 

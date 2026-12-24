@@ -1,6 +1,6 @@
-# PartSignal
+# PartSignals
 
-PartSignal is a frontend for spare parts identification and sourcing. Customers can start from a photograph, equipment description, model number or technical manual, even when they do not know the part name.
+PartSignals is a frontend for spare parts identification and sourcing. Customers can start from a photograph, equipment description, model number or technical manual, even when they do not know the part name.
 
 This repository contains the public website and request-preparation experience. Identification, supplier quotations, checkout and installation booking are not connected yet.
 

@@ -16,7 +16,7 @@ export default function SuppliersPage() {
       <PageIntro
         kicker="For suppliers"
         title="Quote against requests that include evidence."
-        description="Buyers often cannot name the part. PartSignal is designed to collect photographs, model references, symptoms and delivery destinations so suppliers can quote with more context."
+        description="Buyers often cannot name the part. PartSignals is designed to collect photographs, model references, symptoms and delivery destinations so suppliers can quote with more context."
       />
       <section className="container-page grid gap-8 pb-16 lg:grid-cols-2">
         <div className="space-y-5">

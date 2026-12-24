@@ -22,7 +22,7 @@ export default function TechniciansPage() {
           <h2 className="display text-2xl">Safety remains local</h2>
           <p className="mt-4 text-silver">
             Hazardous equipment should only be inspected or repaired by people qualified
-            to do so. PartSignal does not provide repair instructions and does not treat
+            to do so. PartSignals does not provide repair instructions and does not treat
             automated identification as safety verification.
           </p>
         </div>

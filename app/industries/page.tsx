@@ -7,7 +7,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata = pageMetadata({
   title: "Industries",
   description:
-    "PartSignal is designed for automotive, generators, industrial machinery, construction equipment and commercial appliances.",
+    "PartSignals is designed for automotive, generators, industrial machinery, construction equipment and commercial appliances.",
   path: "/industries",
 });
 
@@ -65,7 +65,7 @@ export default function IndustriesPage() {
       <PageIntro
         kicker="Industries"
         title="The same problem appears wherever equipment stops."
-        description="PartSignal is designed for vehicle owners, mechanics, fleet operators, generator owners, construction, manufacturing, hospitality and maintenance businesses. Coverage depends on the suppliers and destinations involved in each request."
+        description="PartSignals is designed for vehicle owners, mechanics, fleet operators, generator owners, construction, manufacturing, hospitality and maintenance businesses. Coverage depends on the suppliers and destinations involved in each request."
       />
       <div className="container-page space-y-8 pb-8">
         {industries.map((industry, index) => (

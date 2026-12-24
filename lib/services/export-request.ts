@@ -10,7 +10,7 @@ export function formatRequestSummary(request: IdentificationRequest) {
           .join("\n");
 
   return [
-    "PartSignal request summary",
+    "PartSignals request summary",
     `Reference: ${request.id}`,
     "",
     "Equipment",
@@ -56,7 +56,7 @@ export function formatEnquiry(enquiry: Enquiry) {
     : "";
 
   return [
-    "PartSignal enquiry",
+    "PartSignals enquiry",
     `Reference: ${enquiry.id}`,
     `Type: ${enquiry.kind}`,
     `Name: ${enquiry.name}`,

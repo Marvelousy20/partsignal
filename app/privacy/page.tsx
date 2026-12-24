@@ -1,10 +1,11 @@
 import Link from "next/link";
+import { site } from "@/lib/config/site";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
   title: "Privacy Policy",
   description:
-    "How PartSignal handles information entered on this website, including local request summaries and downloaded enquiries.",
+    "How PartSignals handles information entered on this website, including local request summaries and downloaded enquiries.",
   path: "/privacy",
 });
 
@@ -54,7 +55,7 @@ export default function PrivacyPage() {
           <h2 className="display text-2xl text-paper">Hosting and sharing</h2>
           <p className="mt-3">
             The website is delivered by the hosting provider that serves these pages.
-            Form contents are not sent to PartSignal through this website. Downloaded
+            Form contents are not sent to PartSignals through this website. Downloaded
             files remain under your control. If you later send a downloaded summary to
             someone else, that sharing is your decision.
           </p>
@@ -69,7 +70,11 @@ export default function PrivacyPage() {
         <section>
           <h2 className="display text-2xl text-paper">Contact</h2>
           <p className="mt-3">
-            Privacy questions can be prepared on the{" "}
+            Privacy questions can be sent to{" "}
+            <a href={`mailto:${site.email}`} className="text-acid">
+              {site.email}
+            </a>{" "}
+            or prepared on the{" "}
             <Link href="/contact" className="text-acid">
               contact page
             </Link>

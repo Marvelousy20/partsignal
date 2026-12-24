@@ -1,10 +1,11 @@
 import Link from "next/link";
+import { site } from "@/lib/config/site";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
   title: "Terms of Service",
   description:
-    "Terms for using the PartSignal website, including identification limitations and qualified verification.",
+    "Terms for using the PartSignals website, including identification limitations and qualified verification.",
   path: "/terms",
 });
 
@@ -12,12 +13,12 @@ export default function TermsPage() {
   return (
     <article className="container-page max-w-3xl py-14">
       <p className="kicker">Terms of Service</p>
-      <h1 className="display section-title mt-3">Using PartSignal</h1>
+      <h1 className="display section-title mt-3">Using PartSignals</h1>
       <div className="mt-8 space-y-8 text-silver">
         <section>
           <h2 className="display text-2xl text-paper">Authorized use</h2>
           <p className="mt-3">
-            You may use this website to learn about PartSignal, prepare request
+            You may use this website to learn about PartSignals, prepare request
             summaries and download enquiry files. You may not misuse the site, attempt
             to disrupt it, or submit information you do not have the right to share.
           </p>
@@ -25,7 +26,7 @@ export default function TermsPage() {
         <section>
           <h2 className="display text-2xl text-paper">Identification limitations</h2>
           <p className="mt-3">
-            PartSignal is designed to help identify spare parts from photographs,
+            PartSignals is designed to help identify spare parts from photographs,
             descriptions, model numbers and manuals. A photograph cannot guarantee exact
             identification, authenticity or compatibility. Candidate parts, when
             available, are research aids.
@@ -58,7 +59,7 @@ export default function TermsPage() {
         <section>
           <h2 className="display text-2xl text-paper">Intellectual property</h2>
           <p className="mt-3">
-            The PartSignal name, site design and original materials belong to PartSignal.
+            The PartSignals name, site design and original materials belong to PartSignals.
             You keep rights in the photographs, manuals and descriptions you provide.
           </p>
         </section>
@@ -73,7 +74,11 @@ export default function TermsPage() {
         <section>
           <h2 className="display text-2xl text-paper">Contact</h2>
           <p className="mt-3">
-            Questions about these terms can be prepared on the{" "}
+            Questions about these terms can be sent to{" "}
+            <a href={`mailto:${site.email}`} className="text-acid">
+              {site.email}
+            </a>{" "}
+            or prepared on the{" "}
             <Link href="/contact" className="text-acid">
               contact page
             </Link>

@@ -12,6 +12,12 @@ export function SiteFooter() {
             Identification-led spare parts research for people who know the equipment,
             even when they do not know the component name.
           </p>
+          <a
+            href={`mailto:${site.email}`}
+            className="mt-4 inline-block text-acid no-underline hover:text-paper"
+          >
+            {site.email}
+          </a>
         </div>
         <FooterColumn title="Product" items={footerNav.product} />
         <FooterColumn title="Company" items={footerNav.company} />

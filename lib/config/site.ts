@@ -1,8 +1,9 @@
 export const site = {
-  name: "PartSignal",
+  name: "PartSignals",
   tagline: "Find the right part. Even when you don't know its name.",
   description:
     "Identify spare parts from a photo, equipment description, model number or technical manual. Research compatibility and source suitable replacements.",
+  email: "contact@partsignals.com",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   locale: "en",
 } as const;

@@ -19,7 +19,7 @@ export default function OpenGraphImage() {
         }}
       >
         <div style={{ display: "flex", fontSize: 28, letterSpacing: 4, color: "#A8ABB1" }}>
-          PARTSIGNAL
+          PARTSIGNALS
         </div>
         <div style={{ display: "flex", fontSize: 68, lineHeight: 1.05, maxWidth: 900 }}>
           Find the right part. Even when you don&apos;t know its name.

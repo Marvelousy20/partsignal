@@ -17,7 +17,7 @@ import { formatUsd, pricing } from "@/lib/config/pricing";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
-  title: "PartSignal",
+  title: "PartSignals",
   description:
     "Find the right spare part even when you do not know its name. Start with a photo, equipment description, model number or technical manual.",
   path: "/",
@@ -114,7 +114,7 @@ export default function HomePage() {
             From an unknown component to a sourced replacement.
           </h2>
           <p className="measure mt-4 text-silver">
-            This is the intended PartSignal workflow: identify the component, compare
+            This is the intended PartSignals workflow: identify the component, compare
             suitable replacements, then purchase with qualified verification where it
             matters.
           </p>
@@ -173,7 +173,7 @@ export default function HomePage() {
             </h2>
             <p className="mt-5 text-silver">
               A conventional catalogue starts with a part number or a name you may not
-              have. PartSignal starts with the equipment in front of you: a worn
+              have. PartSignals starts with the equipment in front of you: a worn
               component, a symptom, a model plate or a page from a manual.
             </p>
             <ol className="mt-8 space-y-4">

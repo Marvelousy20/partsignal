@@ -26,7 +26,7 @@ export function Logo({ compact = false }: { compact?: boolean }) {
     <Link href="/" className="inline-flex items-center gap-2.5 no-underline">
       <LogoMark />
       <span className="display text-[1.15rem] tracking-[-0.04em] text-paper">
-        PartSignal
+        PartSignals
       </span>
       {compact ? null : (
         <span className="sr-only">Home</span>

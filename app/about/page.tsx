@@ -7,7 +7,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata = pageMetadata({
   title: "About Us",
   description:
-    "PartSignal is built around a simple idea: finding a replacement part should not require knowing its exact name.",
+    "PartSignals is built around a simple idea: finding a replacement part should not require knowing its exact name.",
   path: "/about",
 });
 
@@ -17,7 +17,7 @@ export default function AboutPage() {
       <PageIntro
         kicker="About us"
         title="Finding a replacement part should not require knowing its exact name."
-        description="PartSignal is built around a simple idea: finding a replacement part should not require knowing its exact name. Our mission is to make equipment maintenance and spare parts sourcing easier through intelligent identification, transparent comparisons and informed purchasing decisions. We bring the identification and sourcing journey together for individuals and businesses across industries."
+        description="PartSignals is built around a simple idea: finding a replacement part should not require knowing its exact name. Our mission is to make equipment maintenance and spare parts sourcing easier through intelligent identification, transparent comparisons and informed purchasing decisions. We bring the identification and sourcing journey together for individuals and businesses across industries."
       />
       <section className="container-page pb-8">
         <div className="overflow-hidden rounded-[16px] border border-line">
